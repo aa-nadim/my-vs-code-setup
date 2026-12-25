@@ -1,0 +1,40 @@
+{
+  // ── Theme ──────────────────────────────────────────────
+  // Needs the "One Dark Pro" extension. Remove the // to turn it on.
+  // "workbench.colorTheme": "One Dark Pro Darker",
+
+  // ── Editor ─────────────────────────────────────────────
+  "editor.fontSize": 14,
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": false,
+  "editor.cursorBlinking": "expand",
+
+  // ── Formatting (Prettier) ──────────────────────────────
+  // Needs the "Prettier - Code formatter" extension.
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "prettier.semi": true,
+  "prettier.singleQuote": true,
+  "prettier.jsxSingleQuote": true,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  // ── Files ──────────────────────────────────────────────
+  "files.autoSave": "off",
+
+  // ── JavaScript / React ─────────────────────────────────
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact"
+  },
+
+  // ── Terminal ───────────────────────────────────────────
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.fontSize": 14,
+
+  // ── Window ─────────────────────────────────────────────
+  "window.zoomLevel": 2
+}
